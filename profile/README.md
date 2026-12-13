@@ -14,9 +14,9 @@ TruePNT is building an independent global network of fixed monitoring nodes for 
 
 GNSS underpins navigation, timing, and critical infrastructure worldwide, yet most operators have limited independent visibility into real-world signal integrity — especially in complex urban and coastal environments. TruePNT exists to close that gap with a distributed network of fixed monitoring nodes that continuously observe GNSS health, detect interference and anomalies, and make the resulting data and insights available.
 
-## First Node — Miami Beach
+## First Node — Miami
 
-- Solar-powered, fixed station on a high-rise balcony in Miami Beach
+- Solar-powered, fixed station on a high-rise balcony in Miami
 - Dual-frequency (L1 + L5) multi-constellation monitoring (GPS, Galileo, BeiDou, WAAS)
 - Logs per-satellite C/N0, noise floor, and basic multipath indicators
 
