@@ -1,32 +1,15 @@
 # TruePNT
 
-**Independent GNSS Integrity Monitoring**
+**Independent Satellite & RF Signal Monitoring**
 
-TruePNT is building an independent global network of fixed monitoring nodes for continuous visibility into GNSS integrity — signal health, interference, multipath, and spoofing risk — and, over time, broader satellite signal environments.
+TruePNT is building an independent network of fixed stations to monitor satellite and radio frequency (RF) signals. Each station will track how the signals it receives change over time.
 
-🌐 **Website:** [truepnt.com](https://truepnt.com)
+## What we monitor
 
-## Status
+- Downlinks from satellites in low Earth orbit (LEO)
+- Ku-band transmissions and beacons
+- Positioning, navigation, and timing (PNT) telemetry
 
-> **Early stage.** Station software, detection scripts, data formats, and sample observations are coming soon.
+## First station — Miami
 
-## Mission
-
-GNSS underpins navigation, timing, and critical infrastructure worldwide, yet most operators have limited independent visibility into real-world signal integrity — especially in complex urban and coastal environments. TruePNT exists to close that gap with a distributed network of fixed monitoring nodes that continuously observe GNSS health, detect interference and anomalies, and make the resulting data and insights available.
-
-## First Node — Miami
-
-- Solar-powered, fixed station on a high-rise balcony in Miami
-- Dual-frequency (L1 + L5) multi-constellation monitoring (GPS, Galileo, BeiDou, WAAS)
-- Logs per-satellite C/N0, noise floor, and basic multipath indicators
-
-Build notes: [Starting the Balcony GNSS Station](https://truepnt.com/starting-the-balcony-gnss-station)
-
-## Who It's For
-
-Operators, researchers, insurers, and critical infrastructure teams who need clearer, continuous visibility into GNSS signal health, interference, and reliability.
-
-## Links
-
-- Website: [https://truepnt.com](https://truepnt.com)
-- Journal: [https://truepnt.com/starting-the-balcony-gnss-station](https://truepnt.com/starting-the-balcony-gnss-station)
+We’re prototyping our first off-grid station in Miami and documenting the build in the open at [truepnt.com](https://truepnt.com).
